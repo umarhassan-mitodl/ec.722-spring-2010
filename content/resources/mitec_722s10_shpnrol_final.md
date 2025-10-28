@@ -4,8 +4,6 @@ description: This resource contains information related to Shape & Roll team fin
 file: /courses/ec-722-special-topics-at-edgerton-center-developing-world-prosthetics-spring-2010/9be8531430f698046fb74512be451984_MITEC_722S10_shpnrol_final.pdf
 file_size: 431619
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Projects
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

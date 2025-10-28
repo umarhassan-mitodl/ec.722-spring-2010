@@ -3,8 +3,6 @@ content_type: page
 description: This syllabus section provides information on course meeting times, goals,
   structure, readings, assignments, grading, and the schedule of course topics and
   key dates.
-hide_download: true
-hide_download_original: null
 learning_resource_types: []
 ocw_type: CourseSection
 title: Syllabus

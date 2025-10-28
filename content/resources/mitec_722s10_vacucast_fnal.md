@@ -4,8 +4,6 @@ description: This resource contains information related to Vacu-Cast System team
 file: /courses/ec-722-special-topics-at-edgerton-center-developing-world-prosthetics-spring-2010/073d635a7afe026e59ed02b3081e04df_MITEC_722S10_vacucast_fnal.pdf
 file_size: 153056
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Projects
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

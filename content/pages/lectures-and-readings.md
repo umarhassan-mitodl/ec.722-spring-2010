@@ -2,8 +2,6 @@
 content_type: page
 description: This section provides the schedule of lecture topics, lecture materials,
   and links to supplemental resources.
-hide_download: true
-hide_download_original: null
 learning_resource_types: []
 ocw_type: CourseSection
 title: Lectures and Readings
@@ -103,7 +101,7 @@ Physical Rehabilitation Programme. "Manufacturing Guidelines: Trans-Femoral Pros
 
 Physical Rehabilitation Programme. "Manufacturing Guidelines: Trans-Tibial Prosthesis." Geneva, Switzerland: International Committee of the Red Cross, 2006.
 
-International Committee of the Red Cross. "Caring for Landmine Victims." Geneva, Switzerland: International Committee of the Red Cross, 2006. ([PDF](http://www.icrc.org/eng/assets/files/other/caring-landmine-victims-0863.pdf))
+International Committee of the Red Cross. "Caring for Landmine Victims." Geneva, Switzerland: International Committee of the Red Cross, 2006. ({{% resource_link "71a79258-79a1-4277-8596-1c99dd18c285" "PDF" %}})
 
 International Committee of the Red Cross. "Polypropylene Technology." Geneva, Switzerland: International Committee of the Red Cross, 2006.
 
@@ -269,4 +267,4 @@ Stanford Knee — guest lecture by Joel Sadler
 Supplemental Resources
 ----------------------
 
-[International Committee of the Red Cross films and publications catalogue](http://www.icrc.org/eng/resources/publications-films/): online catalog of freely available reports and films on multiple topics
+{{% resource_link "ce62ca25-7fc7-4f45-bebd-972d93068c02" "International Committee of the Red Cross films and publications catalogue" %}}: online catalog of freely available reports and films on multiple topics

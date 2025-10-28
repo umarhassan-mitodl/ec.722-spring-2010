@@ -4,8 +4,6 @@ description: This resource contains information related to problem set 5.
 file: /courses/ec-722-special-topics-at-edgerton-center-developing-world-prosthetics-spring-2010/125ac6e36f3f066747bc41f534eb018a_MITEC_722S10_pset5.pdf
 file_size: 108690
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
